@@ -1,0 +1,338 @@
+/*menu lateral escondido*/
+#menu-lateral{
+    position: fixed;
+    top: 50px;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #faa13b;
+    padding: 20px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+}
+
+/*menu lateral aberto*/
+#menu-lateral.aberto {
+  transform: translateX(0);
+}
+
+/* tira as bolinhas e o espaço padrão das listas*/
+#menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    margin: 0; 
+}
+
+/*espaça os itens do menu*/
+#menu-lateral li{
+    margin-bottom: 14px;
+}
+
+/*arruma os itens do menu mais estéticamente*/
+#menu-lateral a {
+    text-decoration: none;
+    color: #3b232a;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/*estiliza a cor quando passa o mouse por cima*/
+#menu-lateral a:hover {
+    color: #d9954b;;
+}
+
+/*deixou o botão e o nome ateliê da dene alinhados no topo*/
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+}
+
+/*deixa o botão mais bonito*/
+#botao-menu{
+    font-size: 1.5rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/*deixa o nome atliê da dene do lado do botão*/
+.marca-topo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/*centralizou o conteudo e da um espaço pra sessão início*/
+#inicio {
+    text-align: center;
+    padding: 24px 16px;
+}
+
+/*da espaço em baixo do titúlo principal*/
+#inicio h1 {
+    margin-bottom: 24px;
+}
+
+/*coloca os 3 blocos de imagem lado a lado*/
+.destaques {
+    display: flex;
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/*estilo dos 3 blocos de imagem*/
+.destaques > div {
+    flex:1;
+    height: 160px;
+    background-color: #ffd6e5;
+    border-radius: 10px;
+}
+
+/*centraliza o texto sobre*/
+#sobre {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 32px  16px;
+}
+
+#sobre h2,
+#sobre h3 {
+    text-align: center;
+}
+
+#sobre h3 {
+    margin-top: 8px;
+    margin-bottom: 16px;
+    color: #d9954b;
+}
+
+#texto-sobre {
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/*area do cardápio*/
+#cardapio{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+#cardapio h2 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/*um container que permite quebrar a linha*/
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+}
+
+.produto {
+    flex:1 1 240px;
+    max-width: 280px;
+    background-color: #fff8f0;
+    border: 1px solid #f2cad8;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+/*estilo de cada cartão de imagem de doce*/
+.produto h3 {
+    margin-bottom: 8px;
+}
+
+.produto p {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.produto span {
+    font-weight: bold;
+    color: #bd7838;
+}
+
+/*imagens ajustadas no cardápio e nos destaques do inicio*/
+.destaques img, .produto img{
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produto img{
+    margin-bottom: 12px;
+}
+
+.destaques{
+    display: flex;
+  flex-wrap: nowrap;
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.destaques > div{
+flex: 1 1 0;
+  min-width: 0;
+  height: 160px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.destaques img{
+    display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+} 
+
+/* ESTILIZAÇÃO DA PARTE CONTATOS */
+
+
+#contatos {
+    max-width: 900px; /* Limita a largura máxima da seção */
+    margin: 40px auto; /* Centraliza a seção */
+    padding: 32px 20px;
+    text-align: center;
+    background-color: #fff8f0; /* Cor de fundo */
+    border-radius: 15px; /* Cantos arredondados */
+}
+
+#contatos h2 {
+    color: #bd7838;
+    margin-bottom: 25px;
+}
+
+.item-contato {
+    display: inline-block; /* Permite que os itens fiquem lado a lado */
+    width: 220px;
+    margin: 10px;
+    padding: 20px; 
+    background-color: white;
+    border: 1px solid #f3d8bd;
+    border-radius: 12px;
+    vertical-align: top;
+}
+
+.item-contato h3 {
+    color: #d9954b;
+    margin-bottom: 12px;
+}
+
+.item-contato p {
+    color: #3b232a;
+    font-size: 1rem;
+}
+
+/* ESTILIZAÇÃO DA PARTE CADASTRO */
+    
+.cadastro {
+    width: 90%;
+    max-width: 380px;
+    margin: 40px auto;
+    padding: 24px;
+    box-sizing: border-box;
+    background-color: #fff5f8;
+    border: 1px solid #f2cad8;
+    border-radius: 15px;
+}
+
+
+
+.cadastro h2 {
+    text-align: center;
+    color: #bd7838;
+    margin-bottom: 25px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo-form label {
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #3b232a;
+}
+
+.campo-form input {
+    padding: 12px;
+    border: 1px solid #edc99f;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.campo-form input:focus {
+    border-color: #d9954b;
+    box-shadow: 0 0 5px #edc99f;
+}
+
+.cadastro button {
+    width: 100%;
+    padding: 12px;
+    background-color: #d9954b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cadastro button:hover {
+    background-color: #bd7838;
+}
+
+
+/* NOVO VISUAL DO MENU LATERAL */
+
+#menu-lateral {
+    background-color: #FFF4E8;
+    width: 230px;
+    padding: 25px 18px;
+    box-shadow: 3px 0 12px rgba(100, 60, 30, 0.10);
+}
+
+/* ORGANIZAÇÃO DOS LINKS */
+
+#menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+#menu-lateral li {
+    margin-bottom: 12px;
+}
+
+/* APARÊNCIA DOS NOMES */
+
+#menu-lateral a {
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #593D2B;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+#menu-lateral a:hover {
+    background-color: #F3D8BD;
+    color: #9B5E2E;
+    padding-left: 22px;
+}

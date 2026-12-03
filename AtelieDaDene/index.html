@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ateliê da Dene</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="menu">
+        <button id="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="Menu lateral">
+            ☰
+        </button>
+        <span class="marca-topo">Ateliê da Dene</span>
+    </header>
+
+    <aside id="menu-lateral" aria-label="Menu de navegação">
+        <nav>
+            <ul>
+                <li><a href="#inicio">início</a></li>
+                <li><a href="#sobre">sobre</a></li>
+                <li><a href="#cardapio">cardápio</a></li>
+                <li><a href="#contatos">contatos</a></li>
+                <li><a href="#cadastro">cadastro</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!--pagina inicio-->
+    <section id="inicio">
+        <h1>Ateliê da Dene</h1>
+        <div class="destaques">
+            <div><img src="img/torta de limão 1.jpeg" alt="Torta de limão"></div>
+            <div><img src="img/brigadeiro de ninho.jpeg" alt="Brigadeiro de ninho"></div>
+            <div><img src="img/mini bolo de cenoura.jpeg" alt="Mini bolo de cenoura"></div>
+        </div>
+    </section>
+
+    <!--pagina sobre-->
+    <section id="sobre">
+        <h2>Ateliê da Dene</h2>
+        <h3>Sobre:</h3>
+        <p id="txt-sobre">
+
+O Ateliê da Dene nasceu do carinho de uma mãe e da vontade de transformar sentimentos em doces.
+
+Para mim, a confeitaria vai muito além de preparar sobremesas. É uma forma de expressar amor, cuidado e afeto. Um pouquinho do carinho que dedico aos meus filhos é colocado em cada receita e compartilhado com cada pessoa que experimenta um doce feito por mim.
+
+O Ateliê também é o meu refúgio, meu momento de terapia, meu espaço de criação e realização. É onde encontro alegria em transformar ingredientes simples em momentos especiais.
+
+Acredito que a comida tem o poder de despertar lembranças, aproximar pessoas e tornar momentos ainda mais doces. Por isso, cada preparo é feito com dedicação, cuidado e muito carinho.
+
+Mais do que doces, quero entregar pequenos momentos de afeto, daqueles que ficam na memória e no coração.
+
+Seja bem-vindo ao Ateliê da Dene! ❤️
+        </p>
+    </section>
+
+    <!--pagina cardápio-->
+    <section id="cardapio">
+        <h2>Cardápio</h2>
+        
+        <div class="lista-produtos">
+            <article class="produto">
+                <img src="img/brownnie.jpeg" alt="Brownnie">
+                <h3>Brownnie</h3>
+                <p>Classico da Dene, um brownnie bem chocolatudo para você</p>
+                <span>R$13,00</span>
+            </article>
+
+            <article class="produto">
+                <img src="img/torta de limão 3.jpeg" alt="torta de limão 2">
+                <h3>Torta de limão</h3>
+                <p>Deliciosa torta de limão finalizada com merengue maçaricado e raspas de limão</p>
+                <span>R$30,00</span>
+            </article>
+        </div>
+    </section>
+
+    <!--pagina contatos-->
+    <section id="contatos">
+        <h2>Contatos</h2>
+
+        <div class="item-contato">
+            <h3>Whatsapp</h3>
+            <p>11 95473-3075</p>
+        </div>
+
+        <div class="item-contato">
+            <h3>Instagram</h3>
+            <p>@ateliedadene</p>
+        </div>
+
+        <div class="item-contato">
+            <h3>Telefone</h3>
+            <p>11 95473-3075</p>
+        </div>
+    </section>
+
+    <!--pagina de cadastro-->
+    <section id = "cadastro" class="cadastro">
+        <h2>Cadastro</h2>
+
+        <form id="form-cadastro">
+            <div class="campo-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <div class="campo-form">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="campo-form">
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+            </div>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
